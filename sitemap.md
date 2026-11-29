@@ -1,12 +1,15 @@
-> 更新时间：2026-11-29（新增 3 条）
+> 更新时间：2026-11-30（新增 3 条）
 
 # 老百姓办事指南 - 网站链接地图
-> 自动同步时间：2026-11-29 00:35:00
+> 自动同步时间：2026-11-30 00:35:00
 > 网站地址：[https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-> 共 3367 个链接
+> 共 3370 个链接
 ## 网站首页
 - [https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-## 所有文章（2445篇）
+## 所有文章（2448篇）
+- [235元含观光车：阿尔山冬季门票比旺季省50元/人，海拉尔出发322.7公里这笔账](https://laobaixingbanshi.com/wanle/alshan-235-yuan-menpiao-dongji-1130.html)
+- [12月31日关闸：2027年居民医保400元，海拉尔这三类人只交200元或0元](https://laobaixingbanshi.com/shebao/hulunbeier-2027-jumin-yibao-400-yuan-1130.html)
+- [15个岗位、包住：贵州城市职业学院中专部招人，面试为什么排在1月4日](https://laobaixingbanshi.com/zhaokao/guizhou-chengshi-zhiye-xueyuan-15ren-1130.html)
 - [113个岗，明天24点关闸：贵州邮政秋招只能报一个岗位，材料今晚就得理清](https://laobaixingbanshi.com/zhaokao/guizhou-youzheng-113ren-1130-jiezhi-1129.html)
 - [证书集中领取就两天，错过了怎么拿？内蒙古这批测绘师、设备监理师的补领路子](https://laobaixingbanshi.com/kaozheng/neimenggu-cehuishi-shebei-jianlishi-zhengshu-lingqu-1129.html)
 - [房东一句话就能让你搬走：二房东转租，签约前必须先拿到这张纸](https://laobaixingbanshi.com/falv/erfangdong-zhuanzu-fangdong-yiju-hua-1129.html)
@@ -3415,3 +3418,8 @@
 - [113个岗，明天24点关闸：贵州邮政秋招只能报一个岗位，材料今晚就得理清](https://laobaixingbanshi.com/zhaokao/guizhou-youzheng-113ren-1130-jiezhi-1129.html)
 - [证书集中领取就两天，错过了怎么拿？内蒙古这批测绘师、设备监理师的补领路子](https://laobaixingbanshi.com/kaozheng/neimenggu-cehuishi-shebei-jianlishi-zhengshu-lingqu-1129.html)
 - [房东一句话就能让你搬走：二房东转租，签约前必须先拿到这张纸](https://laobaixingbanshi.com/falv/erfangdong-zhuanzu-fangdong-yiju-hua-1129.html)
+
+## 2026-11-30（3篇：旅游酒店1 / 社保医保1 / 招考就业1）
+- [235元含观光车：阿尔山冬季门票比旺季省50元/人，海拉尔出发322.7公里这笔账](https://laobaixingbanshi.com/wanle/alshan-235-yuan-menpiao-dongji-1130.html)
+- [12月31日关闸：2027年居民医保400元，海拉尔这三类人只交200元或0元](https://laobaixingbanshi.com/shebao/hulunbeier-2027-jumin-yibao-400-yuan-1130.html)
+- [15个岗位、包住：贵州城市职业学院中专部招人，面试为什么排在1月4日](https://laobaixingbanshi.com/zhaokao/guizhou-chengshi-zhiye-xueyuan-15ren-1130.html)
