@@ -1,12 +1,15 @@
-> 更新时间：2026-11-30（新增 3 条）
+> 更新时间：2026-12-01（新增 3 条）
 
 # 老百姓办事指南 - 网站链接地图
-> 自动同步时间：2026-11-30 00:35:00
+> 自动同步时间：2026-12-01 00:45:00
 > 网站地址：[https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-> 共 3370 个链接
+> 共 3373 个链接
 ## 网站首页
 - [https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-## 所有文章（2448篇）
+## 所有文章（2451篇）
+- [673个名额只剩3天：重庆区县事业单位12月4日9点关闸，135个岗位还没人报](https://laobaixingbanshi.com/zhaokao/chongqing-quxian-shiyedanwei-673ren-1201.html)
+- [1350元的满洲里套娃酒店套餐，把两张门票按淡季价扣掉还剩多少房费](https://laobaixingbanshi.com/wanle/manzhouli-taowa-jiudian-b-1350-yuan-1201.html)
+- [13.2元一把的除雪铲顶得住零下二十几度吗？我把它三张细节图看完了](https://laobaixingbanshi.com/wanle/leiben-chuxuechan-13-yuan-1201.html)
 - [235元含观光车：阿尔山冬季门票比旺季省50元/人，海拉尔出发322.7公里这笔账](https://laobaixingbanshi.com/wanle/alshan-235-yuan-menpiao-dongji-1130.html)
 - [12月31日关闸：2027年居民医保400元，海拉尔这三类人只交200元或0元](https://laobaixingbanshi.com/shebao/hulunbeier-2027-jumin-yibao-400-yuan-1130.html)
 - [15个岗位、包住：贵州城市职业学院中专部招人，面试为什么排在1月4日](https://laobaixingbanshi.com/zhaokao/guizhou-chengshi-zhiye-xueyuan-15ren-1130.html)
@@ -3423,3 +3426,8 @@
 - [235元含观光车：阿尔山冬季门票比旺季省50元/人，海拉尔出发322.7公里这笔账](https://laobaixingbanshi.com/wanle/alshan-235-yuan-menpiao-dongji-1130.html)
 - [12月31日关闸：2027年居民医保400元，海拉尔这三类人只交200元或0元](https://laobaixingbanshi.com/shebao/hulunbeier-2027-jumin-yibao-400-yuan-1130.html)
 - [15个岗位、包住：贵州城市职业学院中专部招人，面试为什么排在1月4日](https://laobaixingbanshi.com/zhaokao/guizhou-chengshi-zhiye-xueyuan-15ren-1130.html)
+
+## 2026-12-01（3篇：招考就业1 / 旅游酒店1 / 购物优惠1）
+- [673个名额只剩3天：重庆区县事业单位12月4日9点关闸，135个岗位还没人报](https://laobaixingbanshi.com/zhaokao/chongqing-quxian-shiyedanwei-673ren-1201.html)
+- [1350元的满洲里套娃酒店套餐，把两张门票按淡季价扣掉还剩多少房费](https://laobaixingbanshi.com/wanle/manzhouli-taowa-jiudian-b-1350-yuan-1201.html)
+- [13.2元一把的除雪铲顶得住零下二十几度吗？我把它三张细节图看完了](https://laobaixingbanshi.com/wanle/leiben-chuxuechan-13-yuan-1201.html)
