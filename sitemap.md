@@ -1,12 +1,15 @@
-> 更新时间：2026-12-01（新增 3 条）
+> 更新时间：2026-12-02（新增 3 条）
 
 # 老百姓办事指南 - 网站链接地图
-> 自动同步时间：2026-12-01 00:45:00
+> 自动同步时间：2026-12-02 00:32:00
 > 网站地址：[https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-> 共 3373 个链接
+> 共 3376 个链接
 ## 网站首页
 - [https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-## 所有文章（2451篇）
+## 所有文章（2454篇）
+- [6:00到9:30这三个半小时：肯德基2份帕尼尼17.9元，单份折下来8.95](https://laobaixingbanshi.com/wanle/kfc-zaocan-panini-2fen-179-1202.html)
+- [12月31日前不点确认，明年1月工资先少一截：2027年个税扣除怎么改](https://laobaixingbanshi.com/wenku/2027-geshui-zhuanxiang-fujia-kouchu-queren-1202.html)
+- [帮人看了一份装修合同：六处空白，每一处都能多要钱](https://laobaixingbanshi.com/falv/zhuangxiu-hetong-liutiao-bikeng-1202.html)
 - [673个名额只剩3天：重庆区县事业单位12月4日9点关闸，135个岗位还没人报](https://laobaixingbanshi.com/zhaokao/chongqing-quxian-shiyedanwei-673ren-1201.html)
 - [1350元的满洲里套娃酒店套餐，把两张门票按淡季价扣掉还剩多少房费](https://laobaixingbanshi.com/wanle/manzhouli-taowa-jiudian-b-1350-yuan-1201.html)
 - [13.2元一把的除雪铲顶得住零下二十几度吗？我把它三张细节图看完了](https://laobaixingbanshi.com/wanle/leiben-chuxuechan-13-yuan-1201.html)
@@ -3431,3 +3434,8 @@
 - [673个名额只剩3天：重庆区县事业单位12月4日9点关闸，135个岗位还没人报](https://laobaixingbanshi.com/zhaokao/chongqing-quxian-shiyedanwei-673ren-1201.html)
 - [1350元的满洲里套娃酒店套餐，把两张门票按淡季价扣掉还剩多少房费](https://laobaixingbanshi.com/wanle/manzhouli-taowa-jiudian-b-1350-yuan-1201.html)
 - [13.2元一把的除雪铲顶得住零下二十几度吗？我把它三张细节图看完了](https://laobaixingbanshi.com/wanle/leiben-chuxuechan-13-yuan-1201.html)
+
+## 2026-12-02（3篇：本地生活·美团1 / 知识文库1 / 法律合同1）
+- [6:00到9:30这三个半小时：肯德基2份帕尼尼17.9元，单份折下来8.95](https://laobaixingbanshi.com/wanle/kfc-zaocan-panini-2fen-179-1202.html)
+- [12月31日前不点确认，明年1月工资先少一截：2027年个税扣除怎么改](https://laobaixingbanshi.com/wenku/2027-geshui-zhuanxiang-fujia-kouchu-queren-1202.html)
+- [帮人看了一份装修合同：六处空白，每一处都能多要钱](https://laobaixingbanshi.com/falv/zhuangxiu-hetong-liutiao-bikeng-1202.html)
