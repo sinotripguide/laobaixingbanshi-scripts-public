@@ -1,12 +1,15 @@
-> 更新时间：2026-12-02（新增 3 条）
+> 更新时间：2026-12-03（新增 3 条）
 
 # 老百姓办事指南 - 网站链接地图
-> 自动同步时间：2026-12-02 00:32:00
+> 自动同步时间：2026-12-03 00:25:00
 > 网站地址：[https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-> 共 3376 个链接
+> 共 3379 个链接
 ## 网站首页
 - [https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-## 所有文章（2454篇）
+## 所有文章（2457篇）
+- [叉车证四年一换：到期前3个月不递复审，考过的证直接作废](https://laobaixingbanshi.com/kaozheng/chache-n1-zheng-4nian-fushen-1203.html)
+- [民宿接了第一个团，前台却登记不了：卡在旅馆业特种行业许可证](https://laobaixingbanshi.com/chuangye/minsu-lvguan-teye-xukezheng-1203.html)
+- [到账两个月的钱又被划走：遇上拒付，收银台得留住这四样](https://laobaixingbanshi.com/shoukuan/jufu-jutiao-shoujiantai-sizheng-1203.html)
 - [6:00到9:30这三个半小时：肯德基2份帕尼尼17.9元，单份折下来8.95](https://laobaixingbanshi.com/wanle/kfc-zaocan-panini-2fen-179-1202.html)
 - [12月31日前不点确认，明年1月工资先少一截：2027年个税扣除怎么改](https://laobaixingbanshi.com/wenku/2027-geshui-zhuanxiang-fujia-kouchu-queren-1202.html)
 - [帮人看了一份装修合同：六处空白，每一处都能多要钱](https://laobaixingbanshi.com/falv/zhuangxiu-hetong-liutiao-bikeng-1202.html)
@@ -3439,3 +3442,8 @@
 - [6:00到9:30这三个半小时：肯德基2份帕尼尼17.9元，单份折下来8.95](https://laobaixingbanshi.com/wanle/kfc-zaocan-panini-2fen-179-1202.html)
 - [12月31日前不点确认，明年1月工资先少一截：2027年个税扣除怎么改](https://laobaixingbanshi.com/wenku/2027-geshui-zhuanxiang-fujia-kouchu-queren-1202.html)
 - [帮人看了一份装修合同：六处空白，每一处都能多要钱](https://laobaixingbanshi.com/falv/zhuangxiu-hetong-liutiao-bikeng-1202.html)
+
+## 2026-12-03（3篇：职业考证1 / 创业办事1 / 商户收款1）
+- [叉车证四年一换：到期前3个月不递复审，考过的证直接作废](https://laobaixingbanshi.com/kaozheng/chache-n1-zheng-4nian-fushen-1203.html)
+- [民宿接了第一个团，前台却登记不了：卡在旅馆业特种行业许可证](https://laobaixingbanshi.com/chuangye/minsu-lvguan-teye-xukezheng-1203.html)
+- [到账两个月的钱又被划走：遇上拒付，收银台得留住这四样](https://laobaixingbanshi.com/shoukuan/jufu-jutiao-shoujiantai-sizheng-1203.html)
