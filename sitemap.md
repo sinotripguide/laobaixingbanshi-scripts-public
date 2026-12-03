@@ -1,12 +1,15 @@
-> 更新时间：2026-12-03（新增 3 条）
+> 更新时间：2026-12-04（新增 3 条）
 
 # 老百姓办事指南 - 网站链接地图
-> 自动同步时间：2026-12-03 00:25:00
+> 自动同步时间：2026-12-04 01:10:00
 > 网站地址：[https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-> 共 3379 个链接
+> 共 3382 个链接
 ## 网站首页
 - [https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-## 所有文章（2457篇）
+## 所有文章（2460篇）
+- [天津2027首批事业单位：12月7日16点关闸，改报窗口只开7小时](https://laobaixingbanshi.com/zhaokao/tianjin-shiye-2027-p1-1204.html)
+- [12月别人往北看雪，我往南晒太阳：攀枝花一日900元一台车](https://laobaixingbanshi.com/wanle/panzhihua-nuandong-baoche-1204.html)
+- [养老金停发的那个月，家属还能领两笔钱：丧葬补助金和抚恤金怎么算](https://laobaixingbanshi.com/shebao/yishu-daiyu-sangzang-fuxu-1204.html)
 - [叉车证四年一换：到期前3个月不递复审，考过的证直接作废](https://laobaixingbanshi.com/kaozheng/chache-n1-zheng-4nian-fushen-1203.html)
 - [民宿接了第一个团，前台却登记不了：卡在旅馆业特种行业许可证](https://laobaixingbanshi.com/chuangye/minsu-lvguan-teye-xukezheng-1203.html)
 - [到账两个月的钱又被划走：遇上拒付，收银台得留住这四样](https://laobaixingbanshi.com/shoukuan/jufu-jutiao-shoujiantai-sizheng-1203.html)
@@ -3447,3 +3450,8 @@
 - [叉车证四年一换：到期前3个月不递复审，考过的证直接作废](https://laobaixingbanshi.com/kaozheng/chache-n1-zheng-4nian-fushen-1203.html)
 - [民宿接了第一个团，前台却登记不了：卡在旅馆业特种行业许可证](https://laobaixingbanshi.com/chuangye/minsu-lvguan-teye-xukezheng-1203.html)
 - [到账两个月的钱又被划走：遇上拒付，收银台得留住这四样](https://laobaixingbanshi.com/shoukuan/jufu-jutiao-shoujiantai-sizheng-1203.html)
+
+## 2026-12-04（3篇：招考就业1 / 旅游酒店1 / 社保医保1）
+- [天津2027首批事业单位：12月7日16点关闸，改报窗口只开7小时](https://laobaixingbanshi.com/zhaokao/tianjin-shiye-2027-p1-1204.html)
+- [12月别人往北看雪，我往南晒太阳：攀枝花一日900元一台车](https://laobaixingbanshi.com/wanle/panzhihua-nuandong-baoche-1204.html)
+- [养老金停发的那个月，家属还能领两笔钱：丧葬补助金和抚恤金怎么算](https://laobaixingbanshi.com/shebao/yishu-daiyu-sangzang-fuxu-1204.html)
