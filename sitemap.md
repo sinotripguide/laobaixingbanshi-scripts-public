@@ -1,12 +1,15 @@
-> 更新时间：2026-12-04（新增 3 条）
+> 更新时间：2026-12-05（新增 3 条）
 
 # 老百姓办事指南 - 网站链接地图
-> 自动同步时间：2026-12-04 01:10:00
+> 自动同步时间：2026-12-05 00:25:00
 > 网站地址：[https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-> 共 3382 个链接
+> 共 3385 个链接
 ## 网站首页
 - [https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-## 所有文章（2460篇）
+## 所有文章（2463篇）
+- [零下三十度的夜里，我把电热毯换成了水暖毯：46.9元这床值不值](https://laobaixingbanshi.com/wanle/shuinuan-tan-hailar-1205.html)
+- [13.9元喝到热拿铁：沪上阿姨这张兑换券，海拉尔冬天点外卖的实在用法](https://laobaixingbanshi.com/wanle/hushang-ayi-xiaohuangyou-1205.html)
+- [陪姑姑办高龄津贴，第一趟就被退回：卡在社保卡这一步的人最多](https://laobaixingbanshi.com/wenku/gaoling-jintie-banli-1205.html)
 - [天津2027首批事业单位：12月7日16点关闸，改报窗口只开7小时](https://laobaixingbanshi.com/zhaokao/tianjin-shiye-2027-p1-1204.html)
 - [12月别人往北看雪，我往南晒太阳：攀枝花一日900元一台车](https://laobaixingbanshi.com/wanle/panzhihua-nuandong-baoche-1204.html)
 - [养老金停发的那个月，家属还能领两笔钱：丧葬补助金和抚恤金怎么算](https://laobaixingbanshi.com/shebao/yishu-daiyu-sangzang-fuxu-1204.html)
@@ -3455,3 +3458,8 @@
 - [天津2027首批事业单位：12月7日16点关闸，改报窗口只开7小时](https://laobaixingbanshi.com/zhaokao/tianjin-shiye-2027-p1-1204.html)
 - [12月别人往北看雪，我往南晒太阳：攀枝花一日900元一台车](https://laobaixingbanshi.com/wanle/panzhihua-nuandong-baoche-1204.html)
 - [养老金停发的那个月，家属还能领两笔钱：丧葬补助金和抚恤金怎么算](https://laobaixingbanshi.com/shebao/yishu-daiyu-sangzang-fuxu-1204.html)
+
+## 2026-12-05（3篇：购物优惠1 / 美团1 / 知识文库1）
+- [零下三十度的夜里，我把电热毯换成了水暖毯：46.9元这床值不值](https://laobaixingbanshi.com/wanle/shuinuan-tan-hailar-1205.html)
+- [13.9元喝到热拿铁：沪上阿姨这张兑换券，海拉尔冬天点外卖的实在用法](https://laobaixingbanshi.com/wanle/hushang-ayi-xiaohuangyou-1205.html)
+- [陪姑姑办高龄津贴，第一趟就被退回：卡在社保卡这一步的人最多](https://laobaixingbanshi.com/wenku/gaoling-jintie-banli-1205.html)
