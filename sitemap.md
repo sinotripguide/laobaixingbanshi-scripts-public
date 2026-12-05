@@ -1,12 +1,15 @@
-> 更新时间：2026-12-05（新增 3 条）
+> 更新时间：2026-12-06（新增 3 条）
 
 # 老百姓办事指南 - 网站链接地图
-> 自动同步时间：2026-12-05 00:25:00
+> 自动同步时间：2026-12-06 00:30:00
 > 网站地址：[https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-> 共 3385 个链接
+> 共 3388 个链接
 ## 网站首页
 - [https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-## 所有文章（2463篇）
+## 所有文章（2466篇）
+- [40个岗、清一色护理方向：内蒙古精神卫生中心明天9点开报，报名费一分不收](https://laobaixingbanshi.com/zhaokao/jingshen-weisheng-zhongxin-40ren-1206.html)
+- [草场转包出去，补贴还归你吗？合同里这三处不写，钱可能停发](https://laobaixingbanshi.com/falv/caochang-liuzhuan-hetong-1206.html)
+- [证过期180天直接注销：从业资格证6年一换，呼伦贝尔早就能网上办，不少司机还在跑窗口](https://laobaixingbanshi.com/kaozheng/congye-zigezheng-huanzheng-1206.html)
 - [零下三十度的夜里，我把电热毯换成了水暖毯：46.9元这床值不值](https://laobaixingbanshi.com/wanle/shuinuan-tan-hailar-1205.html)
 - [13.9元喝到热拿铁：沪上阿姨这张兑换券，海拉尔冬天点外卖的实在用法](https://laobaixingbanshi.com/wanle/hushang-ayi-xiaohuangyou-1205.html)
 - [陪姑姑办高龄津贴，第一趟就被退回：卡在社保卡这一步的人最多](https://laobaixingbanshi.com/wenku/gaoling-jintie-banli-1205.html)
@@ -3463,3 +3466,8 @@
 - [零下三十度的夜里，我把电热毯换成了水暖毯：46.9元这床值不值](https://laobaixingbanshi.com/wanle/shuinuan-tan-hailar-1205.html)
 - [13.9元喝到热拿铁：沪上阿姨这张兑换券，海拉尔冬天点外卖的实在用法](https://laobaixingbanshi.com/wanle/hushang-ayi-xiaohuangyou-1205.html)
 - [陪姑姑办高龄津贴，第一趟就被退回：卡在社保卡这一步的人最多](https://laobaixingbanshi.com/wenku/gaoling-jintie-banli-1205.html)
+
+## 2026-12-06（3篇：招考1 / 法律合同1 / 职业考证1）
+- [40个岗、清一色护理方向：内蒙古精神卫生中心明天9点开报，报名费一分不收](https://laobaixingbanshi.com/zhaokao/jingshen-weisheng-zhongxin-40ren-1206.html)
+- [草场转包出去，补贴还归你吗？合同里这三处不写，钱可能停发](https://laobaixingbanshi.com/falv/caochang-liuzhuan-hetong-1206.html)
+- [证过期180天直接注销：从业资格证6年一换，呼伦贝尔早就能网上办，不少司机还在跑窗口](https://laobaixingbanshi.com/kaozheng/congye-zigezheng-huanzheng-1206.html)
