@@ -1,12 +1,15 @@
-> 更新时间：2026-12-06（新增 3 条）
+> 更新时间：2026-12-07（新增 3 条）
 
 # 老百姓办事指南 - 网站链接地图
-> 自动同步时间：2026-12-06 00:30:00
+> 自动同步时间：2026-12-07 00:30:00
 > 网站地址：[https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-> 共 3388 个链接
+> 共 3391 个链接
 ## 网站首页
 - [https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-## 所有文章（2466篇）
+## 所有文章（2469篇）
+- [160元的票，70元那截省不得：冬天去海螺沟，14点后走到门口就白跑](https://laobaixingbanshi.com/wanle/hailuogou-menpiao-guangguanche-1207.html)
+- [把医保余额给爸妈用，我在民生大厦问了一上午：能绑，但他们刷的不是我的报销比例](https://laobaixingbanshi.com/shebao/yibao-zhanghu-jiating-gongji-1207.html)
+- [38岁还能考教师编？南京这次331个岗位，把学历和年龄都写死了](https://laobaixingbanshi.com/zhaokao/nanjing-jiaoshi-331-1207.html)
 - [40个岗、清一色护理方向：内蒙古精神卫生中心明天9点开报，报名费一分不收](https://laobaixingbanshi.com/zhaokao/jingshen-weisheng-zhongxin-40ren-1206.html)
 - [草场转包出去，补贴还归你吗？合同里这三处不写，钱可能停发](https://laobaixingbanshi.com/falv/caochang-liuzhuan-hetong-1206.html)
 - [证过期180天直接注销：从业资格证6年一换，呼伦贝尔早就能网上办，不少司机还在跑窗口](https://laobaixingbanshi.com/kaozheng/congye-zigezheng-huanzheng-1206.html)
@@ -3471,3 +3474,8 @@
 - [40个岗、清一色护理方向：内蒙古精神卫生中心明天9点开报，报名费一分不收](https://laobaixingbanshi.com/zhaokao/jingshen-weisheng-zhongxin-40ren-1206.html)
 - [草场转包出去，补贴还归你吗？合同里这三处不写，钱可能停发](https://laobaixingbanshi.com/falv/caochang-liuzhuan-hetong-1206.html)
 - [证过期180天直接注销：从业资格证6年一换，呼伦贝尔早就能网上办，不少司机还在跑窗口](https://laobaixingbanshi.com/kaozheng/congye-zigezheng-huanzheng-1206.html)
+
+## 2026-12-07（3篇：旅游酒店1 / 社保医保1 / 招考就业1）
+- [160元的票，70元那截省不得：冬天去海螺沟，14点后走到门口就白跑](https://laobaixingbanshi.com/wanle/hailuogou-menpiao-guangguanche-1207.html)
+- [把医保余额给爸妈用，我在民生大厦问了一上午：能绑，但他们刷的不是我的报销比例](https://laobaixingbanshi.com/shebao/yibao-zhanghu-jiating-gongji-1207.html)
+- [38岁还能考教师编？南京这次331个岗位，把学历和年龄都写死了](https://laobaixingbanshi.com/zhaokao/nanjing-jiaoshi-331-1207.html)
