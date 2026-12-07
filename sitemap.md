@@ -1,12 +1,15 @@
-> 更新时间：2026-12-07（新增 3 条）
+> 更新时间：2026-12-08（新增 3 条）
 
 # 老百姓办事指南 - 网站链接地图
-> 自动同步时间：2026-12-07 00:30:00
+> 自动同步时间：2026-12-08 00:35:00
 > 网站地址：[https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-> 共 3391 个链接
+> 共 3394 个链接
 ## 网站首页
 - [https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-## 所有文章（2469篇）
+## 所有文章（2472篇）
+- [112个编制岗，免笔试的只有32个：惠州惠城这次教师招聘，两条通道别报错](https://laobaixingbanshi.com/zhaokao/huicheng-jiaoshi-112-1208.html)
+- [368元住古尔沟温泉山庄，含2人早餐和2张温泉票：三个人去，这笔账我算了三遍](https://laobaixingbanshi.com/wanle/glg-wenquan-shanzhuang-1208.html)
+- [105.9元的苏泊尔6.5L电火锅，一家五口涮一顿够不够：先把这4个尺寸量了](https://laobaixingbanshi.com/wanle/supor-dianhuoguo-6-5l-1208.html)
 - [160元的票，70元那截省不得：冬天去海螺沟，14点后走到门口就白跑](https://laobaixingbanshi.com/wanle/hailuogou-menpiao-guangguanche-1207.html)
 - [把医保余额给爸妈用，我在民生大厦问了一上午：能绑，但他们刷的不是我的报销比例](https://laobaixingbanshi.com/shebao/yibao-zhanghu-jiating-gongji-1207.html)
 - [38岁还能考教师编？南京这次331个岗位，把学历和年龄都写死了](https://laobaixingbanshi.com/zhaokao/nanjing-jiaoshi-331-1207.html)
@@ -3479,3 +3482,8 @@
 - [160元的票，70元那截省不得：冬天去海螺沟，14点后走到门口就白跑](https://laobaixingbanshi.com/wanle/hailuogou-menpiao-guangguanche-1207.html)
 - [把医保余额给爸妈用，我在民生大厦问了一上午：能绑，但他们刷的不是我的报销比例](https://laobaixingbanshi.com/shebao/yibao-zhanghu-jiating-gongji-1207.html)
 - [38岁还能考教师编？南京这次331个岗位，把学历和年龄都写死了](https://laobaixingbanshi.com/zhaokao/nanjing-jiaoshi-331-1207.html)
+
+## 2026-12-08（3篇：招考就业1 / 旅游酒店1 / 购物优惠1）
+- [112个编制岗，免笔试的只有32个：惠州惠城这次教师招聘，两条通道别报错](https://laobaixingbanshi.com/zhaokao/huicheng-jiaoshi-112-1208.html)
+- [368元住古尔沟温泉山庄，含2人早餐和2张温泉票：三个人去，这笔账我算了三遍](https://laobaixingbanshi.com/wanle/glg-wenquan-shanzhuang-1208.html)
+- [105.9元的苏泊尔6.5L电火锅，一家五口涮一顿够不够：先把这4个尺寸量了](https://laobaixingbanshi.com/wanle/supor-dianhuoguo-6-5l-1208.html)
