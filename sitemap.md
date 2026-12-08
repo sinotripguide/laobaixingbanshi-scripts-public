@@ -1,12 +1,15 @@
-> 更新时间：2026-12-08（新增 3 条）
+> 更新时间：2026-12-09（新增 3 条）
 
 # 老百姓办事指南 - 网站链接地图
-> 自动同步时间：2026-12-08 00:35:00
+> 自动同步时间：2026-12-09 00:30:00
 > 网站地址：[https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-> 共 3394 个链接
+> 共 3397 个链接
 ## 网站首页
 - [https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-## 所有文章（2472篇）
+## 所有文章（2475篇）
+- [49元洗3件还包上门取送：羽绒服这单到底值不值，先看清这4件事](https://laobaixingbanshi.com/wanle/mt-wanxi-3jian-1209.html)
+- [陪邻居跑了两趟街道办才递进去：低保申请书最容易写错的三行，窗口一眼就看出来](https://laobaixingbanshi.com/wenku/dibao-shenqingshu-1209.html)
+- [转让费付完才被告知执照变更不了：店铺转让合同缺这5条，钱和店都可能落空](https://laobaixingbanshi.com/falv/dianpu-zhuanrang-1209.html)
 - [112个编制岗，免笔试的只有32个：惠州惠城这次教师招聘，两条通道别报错](https://laobaixingbanshi.com/zhaokao/huicheng-jiaoshi-112-1208.html)
 - [368元住古尔沟温泉山庄，含2人早餐和2张温泉票：三个人去，这笔账我算了三遍](https://laobaixingbanshi.com/wanle/glg-wenquan-shanzhuang-1208.html)
 - [105.9元的苏泊尔6.5L电火锅，一家五口涮一顿够不够：先把这4个尺寸量了](https://laobaixingbanshi.com/wanle/supor-dianhuoguo-6-5l-1208.html)
@@ -3487,3 +3490,8 @@
 - [112个编制岗，免笔试的只有32个：惠州惠城这次教师招聘，两条通道别报错](https://laobaixingbanshi.com/zhaokao/huicheng-jiaoshi-112-1208.html)
 - [368元住古尔沟温泉山庄，含2人早餐和2张温泉票：三个人去，这笔账我算了三遍](https://laobaixingbanshi.com/wanle/glg-wenquan-shanzhuang-1208.html)
 - [105.9元的苏泊尔6.5L电火锅，一家五口涮一顿够不够：先把这4个尺寸量了](https://laobaixingbanshi.com/wanle/supor-dianhuoguo-6-5l-1208.html)
+
+## 2026-12-09（3篇：本地生活·美团1 / 知识文库1 / 法律合同1）
+- [49元洗3件还包上门取送：羽绒服这单到底值不值，先看清这4件事](https://laobaixingbanshi.com/wanle/mt-wanxi-3jian-1209.html)
+- [陪邻居跑了两趟街道办才递进去：低保申请书最容易写错的三行，窗口一眼就看出来](https://laobaixingbanshi.com/wenku/dibao-shenqingshu-1209.html)
+- [转让费付完才被告知执照变更不了：店铺转让合同缺这5条，钱和店都可能落空](https://laobaixingbanshi.com/falv/dianpu-zhuanrang-1209.html)
