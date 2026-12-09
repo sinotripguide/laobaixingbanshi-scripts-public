@@ -1,12 +1,15 @@
-> 更新时间：2026-12-09（新增 3 条）
+> 更新时间：2026-12-10（新增 3 条）
 
 # 老百姓办事指南 - 网站链接地图
-> 自动同步时间：2026-12-09 00:30:00
+> 自动同步时间：2026-12-10 00:35:00
 > 网站地址：[https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-> 共 3397 个链接
+> 共 3442 个链接
 ## 网站首页
 - [https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-## 所有文章（2475篇）
+## 所有文章（2478篇）
+- [电工证不用三年一审了：2026年6月起改成6年换证，卡人的是到期前那6个月](https://laobaixingbanshi.com/kaozheng/tezhong-zuoye-huanzheng-1210.html)
+- [注册资本写了100万，2027年6月30日前得说清楚：这笔钱不是写在纸上就算](https://laobaixingbanshi.com/chuangye/zhuce-ziben-5nian-1210.html)
+- [店盘下来了，收款码却过不了户：账户实名跟着执照走，只能注销重开](https://laobaixingbanshi.com/shoukuan/shoukuanma-guohu-1210.html)
 - [49元洗3件还包上门取送：羽绒服这单到底值不值，先看清这4件事](https://laobaixingbanshi.com/wanle/mt-wanxi-3jian-1209.html)
 - [陪邻居跑了两趟街道办才递进去：低保申请书最容易写错的三行，窗口一眼就看出来](https://laobaixingbanshi.com/wenku/dibao-shenqingshu-1209.html)
 - [转让费付完才被告知执照变更不了：店铺转让合同缺这5条，钱和店都可能落空](https://laobaixingbanshi.com/falv/dianpu-zhuanrang-1209.html)
@@ -3495,3 +3498,8 @@
 - [49元洗3件还包上门取送：羽绒服这单到底值不值，先看清这4件事](https://laobaixingbanshi.com/wanle/mt-wanxi-3jian-1209.html)
 - [陪邻居跑了两趟街道办才递进去：低保申请书最容易写错的三行，窗口一眼就看出来](https://laobaixingbanshi.com/wenku/dibao-shenqingshu-1209.html)
 - [转让费付完才被告知执照变更不了：店铺转让合同缺这5条，钱和店都可能落空](https://laobaixingbanshi.com/falv/dianpu-zhuanrang-1209.html)
+
+## 2026-12-10（3篇：职业考证1 / 创业办事1 / 商户收款1）
+- [电工证不用三年一审了：2026年6月起改成6年换证，卡人的是到期前那6个月](https://laobaixingbanshi.com/kaozheng/tezhong-zuoye-huanzheng-1210.html)
+- [注册资本写了100万，2027年6月30日前得说清楚：这笔钱不是写在纸上就算](https://laobaixingbanshi.com/chuangye/zhuce-ziben-5nian-1210.html)
+- [店盘下来了，收款码却过不了户：账户实名跟着执照走，只能注销重开](https://laobaixingbanshi.com/shoukuan/shoukuanma-guohu-1210.html)
