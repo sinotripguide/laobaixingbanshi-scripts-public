@@ -1,12 +1,15 @@
-> 更新时间：2026-12-10（新增 3 条）
+> 更新时间：2026-12-11（新增 3 条）
 
 # 老百姓办事指南 - 网站链接地图
-> 自动同步时间：2026-12-10 00:35:00
+> 自动同步时间：2026-12-11 00:35:00
 > 网站地址：[https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-> 共 3400 个链接
+> 共 3448 个链接
 ## 网站首页
 - [https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-## 所有文章（2478篇）
+## 所有文章（2481篇）
+- [148个事业编、面试却设在呼和浩特：乌海首批人才引进12月18日18点关网](https://laobaixingbanshi.com/zhaokao/wuhai-148-rencai-yinjin-1211.html)
+- [860元的元阳2日小团，门票到底含不含：我把四笔账摊开算了](https://laobaixingbanshi.com/wanle/yuanyang-titian-2ri-860-1211.html)
+- [产检、住院、门诊手术三项不设起付线：呼伦贝尔生育险新政，灵活就业一年多交303.48元](https://laobaixingbanshi.com/shebao/hlbe-shengyu-baoxian-2026-1211.html)
 - [电工证不用三年一审了：2026年6月起改成6年换证，卡人的是到期前那6个月](https://laobaixingbanshi.com/kaozheng/tezhong-zuoye-huanzheng-1210.html)
 - [注册资本写了100万，2027年6月30日前得说清楚：这笔钱不是写在纸上就算](https://laobaixingbanshi.com/chuangye/zhuce-ziben-5nian-1210.html)
 - [店盘下来了，收款码却过不了户：账户实名跟着执照走，只能注销重开](https://laobaixingbanshi.com/shoukuan/shoukuanma-guohu-1210.html)
@@ -3503,3 +3506,8 @@
 - [电工证不用三年一审了：2026年6月起改成6年换证，卡人的是到期前那6个月](https://laobaixingbanshi.com/kaozheng/tezhong-zuoye-huanzheng-1210.html)
 - [注册资本写了100万，2027年6月30日前得说清楚：这笔钱不是写在纸上就算](https://laobaixingbanshi.com/chuangye/zhuce-ziben-5nian-1210.html)
 - [店盘下来了，收款码却过不了户：账户实名跟着执照走，只能注销重开](https://laobaixingbanshi.com/shoukuan/shoukuanma-guohu-1210.html)
+
+## 2026-12-11（3篇：招考就业1 / 旅游酒店1 / 社保医保1）
+- [148个事业编、面试却设在呼和浩特：乌海首批人才引进12月18日18点关网](https://laobaixingbanshi.com/zhaokao/wuhai-148-rencai-yinjin-1211.html)
+- [860元的元阳2日小团，门票到底含不含：我把四笔账摊开算了](https://laobaixingbanshi.com/wanle/yuanyang-titian-2ri-860-1211.html)
+- [产检、住院、门诊手术三项不设起付线：呼伦贝尔生育险新政，灵活就业一年多交303.48元](https://laobaixingbanshi.com/shebao/hlbe-shengyu-baoxian-2026-1211.html)
