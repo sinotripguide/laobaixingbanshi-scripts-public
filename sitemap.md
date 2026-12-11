@@ -1,12 +1,15 @@
-> 更新时间：2026-12-11（新增 3 条）
+> 更新时间：2026-12-12（新增 3 条）
 
 # 老百姓办事指南 - 网站链接地图
-> 自动同步时间：2026-12-11 00:35:00
+> 自动同步时间：2026-12-12 00:35:00
 > 网站地址：[https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-> 共 3448 个链接
+> 共 3454 个链接
 ## 网站首页
 - [https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-## 所有文章（2481篇）
+## 所有文章（2484篇）
+- [18.9元的麦当劳巨无霸两件套：702城能买，可只有6天能用](https://laobaixingbanshi.com/wanle/mcd-juwuba-18-9-1212.html)
+- [家里突然出事拿不出钱，海拉尔的临时救助能给多少？最高一档4848元](https://laobaixingbanshi.com/wenku/hailar-linshi-jiuzhu-808-1212.html)
+- [海拉尔租房：合同不写清热费，60平米一冬1551.6元这笔钱谁掏最容易扯皮](https://laobaixingbanshi.com/falv/hailar-zufang-refei-1551-1212.html)
 - [148个事业编、面试却设在呼和浩特：乌海首批人才引进12月18日18点关网](https://laobaixingbanshi.com/zhaokao/wuhai-148-rencai-yinjin-1211.html)
 - [860元的元阳2日小团，门票到底含不含：我把四笔账摊开算了](https://laobaixingbanshi.com/wanle/yuanyang-titian-2ri-860-1211.html)
 - [产检、住院、门诊手术三项不设起付线：呼伦贝尔生育险新政，灵活就业一年多交303.48元](https://laobaixingbanshi.com/shebao/hlbe-shengyu-baoxian-2026-1211.html)
@@ -3511,3 +3514,8 @@
 - [148个事业编、面试却设在呼和浩特：乌海首批人才引进12月18日18点关网](https://laobaixingbanshi.com/zhaokao/wuhai-148-rencai-yinjin-1211.html)
 - [860元的元阳2日小团，门票到底含不含：我把四笔账摊开算了](https://laobaixingbanshi.com/wanle/yuanyang-titian-2ri-860-1211.html)
 - [产检、住院、门诊手术三项不设起付线：呼伦贝尔生育险新政，灵活就业一年多交303.48元](https://laobaixingbanshi.com/shebao/hlbe-shengyu-baoxian-2026-1211.html)
+
+## 2026-12-12（3篇：本地生活·美团1 / 知识文库1 / 法律合同1）
+- [18.9元的麦当劳巨无霸两件套：702城能买，可只有6天能用](https://laobaixingbanshi.com/wanle/mcd-juwuba-18-9-1212.html)
+- [家里突然出事拿不出钱，海拉尔的临时救助能给多少？最高一档4848元](https://laobaixingbanshi.com/wenku/hailar-linshi-jiuzhu-808-1212.html)
+- [海拉尔租房：合同不写清热费，60平米一冬1551.6元这笔钱谁掏最容易扯皮](https://laobaixingbanshi.com/falv/hailar-zufang-refei-1551-1212.html)
