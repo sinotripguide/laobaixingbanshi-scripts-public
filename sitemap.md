@@ -1,12 +1,14 @@
-> 更新时间：2026-12-12（新增 3 条）
+> 更新时间：2026-12-13（新增 2 条）
 
 # 老百姓办事指南 - 网站链接地图
-> 自动同步时间：2026-12-12 00:35:00
+> 自动同步时间：2026-12-13 00:22:00
 > 网站地址：[https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-> 共 3454 个链接
+> 共 3459 个链接
 ## 网站首页
 - [https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-## 所有文章（2484篇）
+## 所有文章（2486篇）
+- [20个岗里4个不看本科：鄂温克城投12月13日17点关网，简历从高中起不能断](https://laobaixingbanshi.com/zhaokao/ewk-chengtou-20-1213.html)
+- [护士报名开到22日，海拉尔现场确认只给2天：4样材料少一样白跑](https://laobaixingbanshi.com/kaozheng/hushi-hailar-659-1213.html)
 - [18.9元的麦当劳巨无霸两件套：702城能买，可只有6天能用](https://laobaixingbanshi.com/wanle/mcd-juwuba-18-9-1212.html)
 - [家里突然出事拿不出钱，海拉尔的临时救助能给多少？最高一档4848元](https://laobaixingbanshi.com/wenku/hailar-linshi-jiuzhu-808-1212.html)
 - [海拉尔租房：合同不写清热费，60平米一冬1551.6元这笔钱谁掏最容易扯皮](https://laobaixingbanshi.com/falv/hailar-zufang-refei-1551-1212.html)
@@ -3519,3 +3521,7 @@
 - [18.9元的麦当劳巨无霸两件套：702城能买，可只有6天能用](https://laobaixingbanshi.com/wanle/mcd-juwuba-18-9-1212.html)
 - [家里突然出事拿不出钱，海拉尔的临时救助能给多少？最高一档4848元](https://laobaixingbanshi.com/wenku/hailar-linshi-jiuzhu-808-1212.html)
 - [海拉尔租房：合同不写清热费，60平米一冬1551.6元这笔钱谁掏最容易扯皮](https://laobaixingbanshi.com/falv/hailar-zufang-refei-1551-1212.html)
+
+## 2026-12-13（2篇：招考就业1 / 职业考证1）
+- [20个岗里4个不看本科：鄂温克城投12月13日17点关网，简历从高中起不能断](https://laobaixingbanshi.com/zhaokao/ewk-chengtou-20-1213.html)
+- [护士报名开到22日，海拉尔现场确认只给2天：4样材料少一样白跑](https://laobaixingbanshi.com/kaozheng/hushi-hailar-659-1213.html)
