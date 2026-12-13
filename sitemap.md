@@ -1,12 +1,15 @@
-> 更新时间：2026-12-13（新增 2 条）
+> 更新时间：2026-12-14（新增 3 条）
 
 # 老百姓办事指南 - 网站链接地图
-> 自动同步时间：2026-12-13 00:22:00
+> 自动同步时间：2026-12-14 00:25:00
 > 网站地址：[https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-> 共 3459 个链接
+> 共 3464 个链接
 ## 网站首页
 - [https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-## 所有文章（2486篇）
+## 所有文章（2489篇）
+- [22个消防岗里有10个开车的：鄂伦春12月14日现场报名，体测占100分](https://laobaixingbanshi.com/zhaokao/elunchun-xiaofang-22-1214.html)
+- [142元滑3小时还带雪具，扎兰屯金龙山这张票只认平日](https://laobaixingbanshi.com/wanle/zhalantun-jinlongshan-142-1214.html)
+- [12月25日21点关闸：内蒙古灵活就业养老，交过钱的人反而要先去大厅](https://laobaixingbanshi.com/shebao/linghuo-yanglao-1225-1214.html)
 - [20个岗里4个不看本科：鄂温克城投12月13日17点关网，简历从高中起不能断](https://laobaixingbanshi.com/zhaokao/ewk-chengtou-20-1213.html)
 - [护士报名开到22日，海拉尔现场确认只给2天：4样材料少一样白跑](https://laobaixingbanshi.com/kaozheng/hushi-hailar-659-1213.html)
 - [18.9元的麦当劳巨无霸两件套：702城能买，可只有6天能用](https://laobaixingbanshi.com/wanle/mcd-juwuba-18-9-1212.html)
@@ -3525,3 +3528,8 @@
 ## 2026-12-13（2篇：招考就业1 / 职业考证1）
 - [20个岗里4个不看本科：鄂温克城投12月13日17点关网，简历从高中起不能断](https://laobaixingbanshi.com/zhaokao/ewk-chengtou-20-1213.html)
 - [护士报名开到22日，海拉尔现场确认只给2天：4样材料少一样白跑](https://laobaixingbanshi.com/kaozheng/hushi-hailar-659-1213.html)
+
+## 2026-12-14（3篇：招考就业1 / 旅游酒店1 / 社保医保1）
+- [22个消防岗里有10个开车的：鄂伦春12月14日现场报名，体测占100分](https://laobaixingbanshi.com/zhaokao/elunchun-xiaofang-22-1214.html)
+- [142元滑3小时还带雪具，扎兰屯金龙山这张票只认平日](https://laobaixingbanshi.com/wanle/zhalantun-jinlongshan-142-1214.html)
+- [12月25日21点关闸：内蒙古灵活就业养老，交过钱的人反而要先去大厅](https://laobaixingbanshi.com/shebao/linghuo-yanglao-1225-1214.html)
