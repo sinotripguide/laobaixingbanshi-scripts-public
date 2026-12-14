@@ -1,12 +1,15 @@
-> 更新时间：2026-12-14（新增 3 条）
+> 更新时间：2026-12-15（新增 3 条）
 
 # 老百姓办事指南 - 网站链接地图
-> 自动同步时间：2026-12-14 00:25:00
+> 自动同步时间：2026-12-15 00:35:00
 > 网站地址：[https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-> 共 3464 个链接
+> 共 3470 个链接
 ## 网站首页
 - [https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-## 所有文章（2489篇）
+## 所有文章（2492篇）
+- [额尔古纳1个公益岗，月补2430元：真正卡人的不是面试，是社区那张认定表](https://laobaixingbanshi.com/zhaokao/eerguna-gongyi-1-2430-1215.html)
+- [1622元走呼伦贝尔北线3天：9人团含2晚住宿，但室韦这段已经不去了](https://laobaixingbanshi.com/wanle/hulunbeier-3d2n-1622-1215.html)
+- [90.8元一套的羊绒保暖内衣，标的是-10℃，别在呼伦贝尔当一件过冬](https://laobaixingbanshi.com/wanle/yangxin-yangrong-90-1215.html)
 - [22个消防岗里有10个开车的：鄂伦春12月14日现场报名，体测占100分](https://laobaixingbanshi.com/zhaokao/elunchun-xiaofang-22-1214.html)
 - [142元滑3小时还带雪具，扎兰屯金龙山这张票只认平日](https://laobaixingbanshi.com/wanle/zhalantun-jinlongshan-142-1214.html)
 - [12月25日21点关闸：内蒙古灵活就业养老，交过钱的人反而要先去大厅](https://laobaixingbanshi.com/shebao/linghuo-yanglao-1225-1214.html)
@@ -3533,3 +3536,8 @@
 - [22个消防岗里有10个开车的：鄂伦春12月14日现场报名，体测占100分](https://laobaixingbanshi.com/zhaokao/elunchun-xiaofang-22-1214.html)
 - [142元滑3小时还带雪具，扎兰屯金龙山这张票只认平日](https://laobaixingbanshi.com/wanle/zhalantun-jinlongshan-142-1214.html)
 - [12月25日21点关闸：内蒙古灵活就业养老，交过钱的人反而要先去大厅](https://laobaixingbanshi.com/shebao/linghuo-yanglao-1225-1214.html)
+
+## 2026-12-15（3篇：招考就业1 / 旅游酒店1 / 购物优惠1）
+- [额尔古纳1个公益岗，月补2430元：真正卡人的不是面试，是社区那张认定表](https://laobaixingbanshi.com/zhaokao/eerguna-gongyi-1-2430-1215.html)
+- [1622元走呼伦贝尔北线3天：9人团含2晚住宿，但室韦这段已经不去了](https://laobaixingbanshi.com/wanle/hulunbeier-3d2n-1622-1215.html)
+- [90.8元一套的羊绒保暖内衣，标的是-10℃，别在呼伦贝尔当一件过冬](https://laobaixingbanshi.com/wanle/yangxin-yangrong-90-1215.html)
