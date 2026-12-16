@@ -1,15 +1,15 @@
 > 更新时间：2026-12-17（新增 3 条）
 
-- [陪老周去东山党政大楼递材料：中级证1500元，卡住他的是那张“证岗相适”承诺书](https://laobaixingbanshi.com/kaozheng/kaozheng-butie-hailar-1217.html)
-- [30万、3年、贴息50%：海拉尔创业担保贷款，最先卡住的常是配偶那笔消费贷](https://laobaixingbanshi.com/chuangye/chuangye-danbao-daikuan-1217.html)
-- [1万元刷卡，借记卡35元、贷记卡45元、扫码38元：这三笔钱分别进了谁的口袋](https://laobaixingbanshi.com/shoukuan/shuaka-feilv-yijiyima-1217.html)
 # 老百姓办事指南 - 网站链接地图
 > 自动同步时间：2026-12-17 00:45:00
 > 网站地址：[https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-> 共 3470 个链接
+> 共 3476 个链接
 ## 网站首页
 - [https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-## 所有文章（2492篇）
+## 所有文章（2495篇）
+- [陪老周去东山党政大楼递材料：中级证1500元，卡住他的是那张“证岗相适”承诺书](https://laobaixingbanshi.com/kaozheng/kaozheng-butie-hailar-1217.html)
+- [30万、3年、贴息50%：海拉尔创业担保贷款，最先卡住的常是配偶那笔消费贷](https://laobaixingbanshi.com/chuangye/chuangye-danbao-daikuan-1217.html)
+- [1万元刷卡，借记卡35元、贷记卡45元、扫码38元：这三笔钱分别进了谁的口袋](https://laobaixingbanshi.com/shoukuan/shuaka-feilv-yijiyima-1217.html)
 - [额尔古纳1个公益岗，月补2430元：真正卡人的不是面试，是社区那张认定表](https://laobaixingbanshi.com/zhaokao/eerguna-gongyi-1-2430-1215.html)
 - [1622元走呼伦贝尔北线3天：9人团含2晚住宿，但室韦这段已经不去了](https://laobaixingbanshi.com/wanle/hulunbeier-3d2n-1622-1215.html)
 - [90.8元一套的羊绒保暖内衣，标的是-10℃，别在呼伦贝尔当一件过冬](https://laobaixingbanshi.com/wanle/yangxin-yangrong-90-1215.html)
