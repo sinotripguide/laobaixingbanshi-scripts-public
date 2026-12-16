@@ -1,7 +1,10 @@
-> 更新时间：2026-12-15（新增 3 条）
+> 更新时间：2026-12-17（新增 3 条）
 
+- [陪老周去东山党政大楼递材料：中级证1500元，卡住他的是那张“证岗相适”承诺书](https://laobaixingbanshi.com/kaozheng/kaozheng-butie-hailar-1217.html)
+- [30万、3年、贴息50%：海拉尔创业担保贷款，最先卡住的常是配偶那笔消费贷](https://laobaixingbanshi.com/chuangye/chuangye-danbao-daikuan-1217.html)
+- [1万元刷卡，借记卡35元、贷记卡45元、扫码38元：这三笔钱分别进了谁的口袋](https://laobaixingbanshi.com/shoukuan/shuaka-feilv-yijiyima-1217.html)
 # 老百姓办事指南 - 网站链接地图
-> 自动同步时间：2026-12-15 00:35:00
+> 自动同步时间：2026-12-17 00:45:00
 > 网站地址：[https://laobaixingbanshi.com](https://laobaixingbanshi.com)
 > 共 3470 个链接
 ## 网站首页
