@@ -1,7 +1,10 @@
-> 更新时间：2026-12-17（新增 3 条）
+> 更新时间：2026-12-18（新增 3 条）
 
+- [只招1名总会计师：呼伦贝尔经开区城投12月18日开报，5年经验要合同和社保对得上](https://laobaixingbanshi.com/zhaokao/zhaokao-jingkai-zongkuaijishi-1218.html)
+- [海拉尔东山滑雪场3小时223元：市区边上的雪道，2小时和全天票怎么选](https://laobaixingbanshi.com/wanle/lvyou-dongshan-ski-1218.html)
+- [工伤认定别等单位：30天和1年两条线，海拉尔这几个窗口电话先存好](https://laobaixingbanshi.com/shebao/shebao-gongshang-rending-1218.html)
 # 老百姓办事指南 - 网站链接地图
-> 自动同步时间：2026-12-17 00:45:00
+> 自动同步时间：2026-12-18 00:32:00
 > 网站地址：[https://laobaixingbanshi.com](https://laobaixingbanshi.com)
 > 共 3476 个链接
 ## 网站首页
