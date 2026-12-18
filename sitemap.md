@@ -1,12 +1,15 @@
-> 更新时间：2026-12-18（新增 3 条）
+> 更新时间：2026-12-19（新增 3 条）
 
 # 老百姓办事指南 - 网站链接地图
-> 自动同步时间：2026-12-18 00:32:00
+> 自动同步时间：2026-12-19 00:35:00
 > 网站地址：[https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-> 共 3479 个链接
+> 共 3482 个链接
 ## 网站首页
 - [https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-## 所有文章（2495篇）
+## 所有文章（2498篇）
+- [140元的羊毛皮毛一体雪地靴，标价368：海拉尔过冬先看鞋底这三处](https://laobaixingbanshi.com/wanle/haowu-xuedixue-140-1219.html)
+- [12.5元的中杯初雪苹果糖，海拉尔伊仕丹5楼能核销吗？先看这4条](https://laobaixingbanshi.com/wanle/meituan-chabaidao-12-5-1219.html)
+- [养老金资格认证不是年底一次：内蒙古改成6个月一轮，超期次月停发](https://laobaixingbanshi.com/wenku/wenku-yanglao-renzheng-6geyue-1219.html)
 - [只招1名总会计师：呼伦贝尔经开区城投12月18日开报，5年经验要合同和社保对得上](https://laobaixingbanshi.com/zhaokao/zhaokao-jingkai-zongkuaijishi-1218.html)
 - [海拉尔东山滑雪场3小时223元：市区边上的雪道，2小时和全天票怎么选](https://laobaixingbanshi.com/wanle/lvyou-dongshan-ski-1218.html)
 - [工伤认定别等单位：30天和1年两条线，海拉尔这几个窗口电话先存好](https://laobaixingbanshi.com/shebao/shebao-gongshang-rending-1218.html)
@@ -3547,3 +3550,9 @@
 - [额尔古纳1个公益岗，月补2430元：真正卡人的不是面试，是社区那张认定表](https://laobaixingbanshi.com/zhaokao/eerguna-gongyi-1-2430-1215.html)
 - [1622元走呼伦贝尔北线3天：9人团含2晚住宿，但室韦这段已经不去了](https://laobaixingbanshi.com/wanle/hulunbeier-3d2n-1622-1215.html)
 - [90.8元一套的羊绒保暖内衣，标的是-10℃，别在呼伦贝尔当一件过冬](https://laobaixingbanshi.com/wanle/yangxin-yangrong-90-1215.html)
+
+
+## 2026-12-19（3篇：购物优惠1 / 本地生活·美团1 / 知识文库1）
+- [140元的羊毛皮毛一体雪地靴，标价368：海拉尔过冬先看鞋底这三处](https://laobaixingbanshi.com/wanle/haowu-xuedixue-140-1219.html)
+- [12.5元的中杯初雪苹果糖，海拉尔伊仕丹5楼能核销吗？先看这4条](https://laobaixingbanshi.com/wanle/meituan-chabaidao-12-5-1219.html)
+- [养老金资格认证不是年底一次：内蒙古改成6个月一轮，超期次月停发](https://laobaixingbanshi.com/wenku/wenku-yanglao-renzheng-6geyue-1219.html)
