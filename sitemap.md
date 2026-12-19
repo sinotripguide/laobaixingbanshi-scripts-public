@@ -1,12 +1,15 @@
-> 更新时间：2026-12-19（新增 3 条）
+> 更新时间：2026-12-20（新增 3 条）
 
 # 老百姓办事指南 - 网站链接地图
-> 自动同步时间：2026-12-19 00:35:00
+> 自动同步时间：2026-12-20 00:40:00
 > 网站地址：[https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-> 共 3482 个链接
+> 共 3485 个链接
 ## 网站首页
 - [https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-## 所有文章（2498篇）
+## 所有文章（2501篇）
+- [滑雪票背面写“摔伤自负”，真摔了能算数吗？海拉尔雪季维权先做4步](https://laobaixingbanshi.com/falv/ski-injury-liability-hailar-1220.html)
+- [2027卫生资格考试报名已关：缴费时间通知里有两个版本，海拉尔考生先按2月4日盯](https://laobaixingbanshi.com/kaozheng/health-exam-2027-hailar-1220.html)
+- [110个国企岗，12月24日24点关网：海拉尔人报内蒙古交通集团前先算三笔账](https://laobaixingbanshi.com/zhaokao/nmgjt-110-jobs-1220.html)
 - [140元的羊毛皮毛一体雪地靴，标价368：海拉尔过冬先看鞋底这三处](https://laobaixingbanshi.com/wanle/haowu-xuedixue-140-1219.html)
 - [12.5元的中杯初雪苹果糖，海拉尔伊仕丹5楼能核销吗？先看这4条](https://laobaixingbanshi.com/wanle/meituan-chabaidao-12-5-1219.html)
 - [养老金资格认证不是年底一次：内蒙古改成6个月一轮，超期次月停发](https://laobaixingbanshi.com/wenku/wenku-yanglao-renzheng-6geyue-1219.html)
@@ -3556,3 +3559,8 @@
 - [140元的羊毛皮毛一体雪地靴，标价368：海拉尔过冬先看鞋底这三处](https://laobaixingbanshi.com/wanle/haowu-xuedixue-140-1219.html)
 - [12.5元的中杯初雪苹果糖，海拉尔伊仕丹5楼能核销吗？先看这4条](https://laobaixingbanshi.com/wanle/meituan-chabaidao-12-5-1219.html)
 - [养老金资格认证不是年底一次：内蒙古改成6个月一轮，超期次月停发](https://laobaixingbanshi.com/wenku/wenku-yanglao-renzheng-6geyue-1219.html)
+
+## 2026-12-20（3篇：法律合同1 / 职业考证1 / 招考就业1）
+- [滑雪票背面写“摔伤自负”，真摔了能算数吗？海拉尔雪季维权先做4步](https://laobaixingbanshi.com/falv/ski-injury-liability-hailar-1220.html)
+- [2027卫生资格考试报名已关：缴费时间通知里有两个版本，海拉尔考生先按2月4日盯](https://laobaixingbanshi.com/kaozheng/health-exam-2027-hailar-1220.html)
+- [110个国企岗，12月24日24点关网：海拉尔人报内蒙古交通集团前先算三笔账](https://laobaixingbanshi.com/zhaokao/nmgjt-110-jobs-1220.html)
