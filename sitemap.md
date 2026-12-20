@@ -1,12 +1,15 @@
-> 更新时间：2026-12-20（新增 3 条）
+> 更新时间：2026-12-21（新增 3 条）
 
 # 老百姓办事指南 - 网站链接地图
-> 自动同步时间：2026-12-20 00:40:00
+> 自动同步时间：2026-12-21 00:24:26
 > 网站地址：[https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-> 共 3485 个链接
+> 共 3497 个链接
 ## 网站首页
 - [https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-## 所有文章（2501篇）
+## 所有文章（2507篇）
+- [788元起住进宁海森林里：天明山温泉酒店含双早+双人温泉，房间里就能泡](https://laobaixingbanshi.com/wanle/ninghai-tianmingshan-hotspring-hotel-1221.html)
+- [工伤认定后别急着谈赔偿：呼伦贝尔劳动能力鉴定在民生大厦403，伤情稳定再申请](https://laobaixingbanshi.com/shebao/hailar-work-injury-labor-capacity-1221.html)
+- [鄂温克国牧只招1名畜牧兽医：12月22日17点截止，本科+执业兽医证+1年经验](https://laobaixingbanshi.com/zhaokao/ewenke-guomu-veterinarian-1221.html)
 - [滑雪票背面写“摔伤自负”，真摔了能算数吗？海拉尔雪季维权先做4步](https://laobaixingbanshi.com/falv/ski-injury-liability-hailar-1220.html)
 - [2027卫生资格考试报名已关：缴费时间通知里有两个版本，海拉尔考生先按2月4日盯](https://laobaixingbanshi.com/kaozheng/health-exam-2027-hailar-1220.html)
 - [110个国企岗，12月24日24点关网：海拉尔人报内蒙古交通集团前先算三笔账](https://laobaixingbanshi.com/zhaokao/nmgjt-110-jobs-1220.html)
@@ -3564,3 +3567,9 @@
 - [滑雪票背面写“摔伤自负”，真摔了能算数吗？海拉尔雪季维权先做4步](https://laobaixingbanshi.com/falv/ski-injury-liability-hailar-1220.html)
 - [2027卫生资格考试报名已关：缴费时间通知里有两个版本，海拉尔考生先按2月4日盯](https://laobaixingbanshi.com/kaozheng/health-exam-2027-hailar-1220.html)
 - [110个国企岗，12月24日24点关网：海拉尔人报内蒙古交通集团前先算三笔账](https://laobaixingbanshi.com/zhaokao/nmgjt-110-jobs-1220.html)
+
+
+## 2026-12-21（3篇：旅游酒店1 / 社保医保1 / 招考就业1）
+- [788元起住进宁海森林里：天明山温泉酒店含双早+双人温泉，房间里就能泡](https://laobaixingbanshi.com/wanle/ninghai-tianmingshan-hotspring-hotel-1221.html)
+- [工伤认定后别急着谈赔偿：呼伦贝尔劳动能力鉴定在民生大厦403，伤情稳定再申请](https://laobaixingbanshi.com/shebao/hailar-work-injury-labor-capacity-1221.html)
+- [鄂温克国牧只招1名畜牧兽医：12月22日17点截止，本科+执业兽医证+1年经验](https://laobaixingbanshi.com/zhaokao/ewenke-guomu-veterinarian-1221.html)
