@@ -1,12 +1,15 @@
-> 更新时间：2026-12-21（新增 3 条）
+> 更新时间：2026-12-22（新增 3 条）
 
 # 老百姓办事指南 - 网站链接地图
-> 自动同步时间：2026-12-21 00:24:26
+> 自动同步时间：2026-12-22 00:30:27
 > 网站地址：[https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-> 共 3497 个链接
+> 共 3503 个链接
 ## 网站首页
 - [https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-## 所有文章（2507篇）
+## 所有文章（2510篇）
+- [228个技术岗只开到25日17点：内蒙古能源集团这次先卡专业目录，再卡学信网验证期](https://laobaixingbanshi.com/zhaokao/nmgny-228-tech-jobs-1222.html)
+- [1598元腾冲4天3晚私家团：悦椿温泉+无购物，先问清“一价全含”这5项](https://laobaixingbanshi.com/wanle/tengchong-yuechun-private-tour-1222.html)
+- [74.3元艾美特烘鞋器：3.4万+销量，50℃恒温烘一夜，宿舍和家里都能用](https://laobaixingbanshi.com/wanle/amait-hongxieqi-74-1222.html)
 - [788元起住进宁海森林里：天明山温泉酒店含双早+双人温泉，房间里就能泡](https://laobaixingbanshi.com/wanle/ninghai-tianmingshan-hotspring-hotel-1221.html)
 - [工伤认定后别急着谈赔偿：呼伦贝尔劳动能力鉴定在民生大厦403，伤情稳定再申请](https://laobaixingbanshi.com/shebao/hailar-work-injury-labor-capacity-1221.html)
 - [鄂温克国牧只招1名畜牧兽医：12月22日17点截止，本科+执业兽医证+1年经验](https://laobaixingbanshi.com/zhaokao/ewenke-guomu-veterinarian-1221.html)
@@ -3573,3 +3576,8 @@
 - [788元起住进宁海森林里：天明山温泉酒店含双早+双人温泉，房间里就能泡](https://laobaixingbanshi.com/wanle/ninghai-tianmingshan-hotspring-hotel-1221.html)
 - [工伤认定后别急着谈赔偿：呼伦贝尔劳动能力鉴定在民生大厦403，伤情稳定再申请](https://laobaixingbanshi.com/shebao/hailar-work-injury-labor-capacity-1221.html)
 - [鄂温克国牧只招1名畜牧兽医：12月22日17点截止，本科+执业兽医证+1年经验](https://laobaixingbanshi.com/zhaokao/ewenke-guomu-veterinarian-1221.html)
+
+## 2026-12-22（3篇：招考就业1 / 旅游酒店1 / 购物优惠1）
+- [228个技术岗只开到25日17点：内蒙古能源集团这次先卡专业目录，再卡学信网验证期](https://laobaixingbanshi.com/zhaokao/nmgny-228-tech-jobs-1222.html)
+- [1598元腾冲4天3晚私家团：悦椿温泉+无购物，先问清“一价全含”这5项](https://laobaixingbanshi.com/wanle/tengchong-yuechun-private-tour-1222.html)
+- [74.3元艾美特烘鞋器：3.4万+销量，50℃恒温烘一夜，宿舍和家里都能用](https://laobaixingbanshi.com/wanle/amait-hongxieqi-74-1222.html)
