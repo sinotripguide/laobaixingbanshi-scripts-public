@@ -1,12 +1,15 @@
-> 更新时间：2026-12-22（新增 3 条）
+> 更新时间：2026-12-23（新增 3 条）
 
 # 老百姓办事指南 - 网站链接地图
-> 自动同步时间：2026-12-22 00:30:27
+> 自动同步时间：2026-12-23 00:21:18
 > 网站地址：[https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-> 共 3503 个链接
+> 共 3509 个链接
 ## 网站首页
 - [https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-## 所有文章（2510篇）
+## 所有文章（2513篇）
+- [629元住延庆冬奥村还带两张雪票，原价1099，但券只到12月31日](https://laobaixingbanshi.com/wanle/yanqing-olympic-village-ski-629-1223.html)
+- [我劝你先别急着跟供热公司吵：室温不到18℃，先做这三步再谈退费](https://laobaixingbanshi.com/wenku/room-temp-18c-refund-steps-1223.html)
+- [宠物寄养纠纷，九成输在这三句话没写进协议（附2026春节版协议）](https://laobaixingbanshi.com/falv/pet-boarding-agreement-2026-1223.html)
 - [228个技术岗只开到25日17点：内蒙古能源集团这次先卡专业目录，再卡学信网验证期](https://laobaixingbanshi.com/zhaokao/nmgny-228-tech-jobs-1222.html)
 - [1598元腾冲4天3晚私家团：悦椿温泉+无购物，先问清“一价全含”这5项](https://laobaixingbanshi.com/wanle/tengchong-yuechun-private-tour-1222.html)
 - [74.3元艾美特烘鞋器：3.4万+销量，50℃恒温烘一夜，宿舍和家里都能用](https://laobaixingbanshi.com/wanle/amait-hongxieqi-74-1222.html)
@@ -3581,3 +3584,8 @@
 - [228个技术岗只开到25日17点：内蒙古能源集团这次先卡专业目录，再卡学信网验证期](https://laobaixingbanshi.com/zhaokao/nmgny-228-tech-jobs-1222.html)
 - [1598元腾冲4天3晚私家团：悦椿温泉+无购物，先问清“一价全含”这5项](https://laobaixingbanshi.com/wanle/tengchong-yuechun-private-tour-1222.html)
 - [74.3元艾美特烘鞋器：3.4万+销量，50℃恒温烘一夜，宿舍和家里都能用](https://laobaixingbanshi.com/wanle/amait-hongxieqi-74-1222.html)
+
+## 2026-12-23（3篇：本地生活·美团1 / 知识文库1 / 法律合同1）
+- [629元住延庆冬奥村还带两张雪票，原价1099，但券只到12月31日](https://laobaixingbanshi.com/wanle/yanqing-olympic-village-ski-629-1223.html)
+- [我劝你先别急着跟供热公司吵：室温不到18℃，先做这三步再谈退费](https://laobaixingbanshi.com/wenku/room-temp-18c-refund-steps-1223.html)
+- [宠物寄养纠纷，九成输在这三句话没写进协议（附2026春节版协议）](https://laobaixingbanshi.com/falv/pet-boarding-agreement-2026-1223.html)
