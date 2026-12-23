@@ -1,12 +1,15 @@
-> 更新时间：2026-12-23（新增 3 条）
+> 更新时间：2026-12-24（新增 3 条）
 
 # 老百姓办事指南 - 网站链接地图
-> 自动同步时间：2026-12-23 00:21:18
+> 自动同步时间：2026-12-24 00:20:17
 > 网站地址：[https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-> 共 3509 个链接
+> 共 3515 个链接
 ## 网站首页
 - [https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-## 所有文章（2513篇）
+## 所有文章（2516篇）
+- [证书查不到，先别骂发证机构：12月起网查要实名登录，3月1日旧入口关掉](https://laobaixingbanshi.com/kaozheng/cert-online-check-realname-login-2026.html)
+- [店盘下来别急着注销重办：个体户换老板能直接变更，四样材料、六个条件](https://laobaixingbanshi.com/chuangye/individual-business-operator-change-2026.html)
+- [收款码被要求补门头照，别随手拍一张就传：巡检要的三张照片，拍错就得重来](https://laobaixingbanshi.com/shoukuan/merchant-inspection-three-photos-2026.html)
 - [629元住延庆冬奥村还带两张雪票，原价1099，但券只到12月31日](https://laobaixingbanshi.com/wanle/yanqing-olympic-village-ski-629-1223.html)
 - [我劝你先别急着跟供热公司吵：室温不到18℃，先做这三步再谈退费](https://laobaixingbanshi.com/wenku/room-temp-18c-refund-steps-1223.html)
 - [宠物寄养纠纷，九成输在这三句话没写进协议（附2026春节版协议）](https://laobaixingbanshi.com/falv/pet-boarding-agreement-2026-1223.html)
@@ -3589,3 +3592,8 @@
 - [629元住延庆冬奥村还带两张雪票，原价1099，但券只到12月31日](https://laobaixingbanshi.com/wanle/yanqing-olympic-village-ski-629-1223.html)
 - [我劝你先别急着跟供热公司吵：室温不到18℃，先做这三步再谈退费](https://laobaixingbanshi.com/wenku/room-temp-18c-refund-steps-1223.html)
 - [宠物寄养纠纷，九成输在这三句话没写进协议（附2026春节版协议）](https://laobaixingbanshi.com/falv/pet-boarding-agreement-2026-1223.html)
+
+## 2026-12-24（3篇：职业考证1 / 创业办事1 / 商户收款1）
+- [证书查不到，先别骂发证机构：12月起网查要实名登录，3月1日旧入口关掉](https://laobaixingbanshi.com/kaozheng/cert-online-check-realname-login-2026.html)
+- [店盘下来别急着注销重办：个体户换老板能直接变更，四样材料、六个条件](https://laobaixingbanshi.com/chuangye/individual-business-operator-change-2026.html)
+- [收款码被要求补门头照，别随手拍一张就传：巡检要的三张照片，拍错就得重来](https://laobaixingbanshi.com/shoukuan/merchant-inspection-three-photos-2026.html)
