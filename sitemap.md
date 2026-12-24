@@ -1,12 +1,15 @@
-> 更新时间：2026-12-24（新增 3 条）
+> 更新时间：2026-12-25（新增 3 条）
 
 # 老百姓办事指南 - 网站链接地图
-> 自动同步时间：2026-12-24 00:20:17
+> 自动同步时间：2026-12-25 00:24:21
 > 网站地址：[https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-> 共 3515 个链接
+> 共 3521 个链接
 ## 网站首页
 - [https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-## 所有文章（2516篇）
+## 所有文章（2519篇）
+- [包头昆都仑区招208名教师：第二阶段12月25日9点开报，普通岗还能上车](https://laobaixingbanshi.com/zhaokao/baotou-kundulun-teacher-208-recruitment-2026.html)
+- [镜泊湖45元门票怎么用最值：冰瀑、雾凇、宁古塔演艺一天走完](https://laobaixingbanshi.com/wanle/jingpo-lake-45-ticket-winter-icefall-2026.html)
+- [内蒙古长护险要交了：0.3%的费率，失能后能报多少？](https://laobaixingbanshi.com/shebao/inner-mongolia-long-term-care-insurance-2026.html)
 - [证书查不到，先别骂发证机构：12月起网查要实名登录，3月1日旧入口关掉](https://laobaixingbanshi.com/kaozheng/cert-online-check-realname-login-2026.html)
 - [店盘下来别急着注销重办：个体户换老板能直接变更，四样材料、六个条件](https://laobaixingbanshi.com/chuangye/individual-business-operator-change-2026.html)
 - [收款码被要求补门头照，别随手拍一张就传：巡检要的三张照片，拍错就得重来](https://laobaixingbanshi.com/shoukuan/merchant-inspection-three-photos-2026.html)
@@ -3597,3 +3600,8 @@
 - [证书查不到，先别骂发证机构：12月起网查要实名登录，3月1日旧入口关掉](https://laobaixingbanshi.com/kaozheng/cert-online-check-realname-login-2026.html)
 - [店盘下来别急着注销重办：个体户换老板能直接变更，四样材料、六个条件](https://laobaixingbanshi.com/chuangye/individual-business-operator-change-2026.html)
 - [收款码被要求补门头照，别随手拍一张就传：巡检要的三张照片，拍错就得重来](https://laobaixingbanshi.com/shoukuan/merchant-inspection-three-photos-2026.html)
+
+## 2026-12-25（3篇：招考1 / 旅游1 / 社保医保1）
+- [包头昆都仑区招208名教师：第二阶段12月25日9点开报，普通岗还能上车](https://laobaixingbanshi.com/zhaokao/baotou-kundulun-teacher-208-recruitment-2026.html)
+- [镜泊湖45元门票怎么用最值：冰瀑、雾凇、宁古塔演艺一天走完](https://laobaixingbanshi.com/wanle/jingpo-lake-45-ticket-winter-icefall-2026.html)
+- [内蒙古长护险要交了：0.3%的费率，失能后能报多少？](https://laobaixingbanshi.com/shebao/inner-mongolia-long-term-care-insurance-2026.html)
