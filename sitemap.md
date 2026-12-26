@@ -1,12 +1,15 @@
-> 更新时间：2026-12-26（新增 3 条）
+> 更新时间：2026-12-27（新增 3 条）
 
 # 老百姓办事指南 - 网站链接地图
-> 自动同步时间：2026-12-26 00:24:12
+> 自动同步时间：2026-12-27 00:24:45
 > 网站地址：[https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-> 共 3527 个链接
+> 共 3533 个链接
 ## 网站首页
 - [https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-## 所有文章（2522篇）
+## 所有文章（2525篇）
+- [二手车交了定金又反悔，钱能要回来吗？这份协议里6条先写死，过户少跑三趟](https://laobaixingbanshi.com/falv/used-car-deposit-six-clauses-hailar-2026.html)
+- [2027初级会计1月5日开报：160元、6个批次，最该先办的是1月26日前那道信息采集](https://laobaixingbanshi.com/kaozheng/2027-primary-accounting-registration-inner-mongolia.html)
+- [今天17点关网：包头医学院一附院69个控制数岗，护理36人里30个只给应届和择业期](https://laobaixingbanshi.com/zhaokao/baotou-medical-college-hospital-69-posts-2027.html)
 - [79元买只Zippo保温杯，已拼9287件：零下二十度带出门，我盯的是这三处](https://laobaixingbanshi.com/wanle/zippo-thermos-79-yuan-pdd-2026.html)
 - [门店25元，券后14.9：瑞幸这杯99%黑巧美式，1103个城市都能下单抵扣](https://laobaixingbanshi.com/wanle/luckin-dark-chocolate-americano-149-meituan-2026.html)
 - [内蒙古失业金12月起涨到2375元：缴1年只领2个月，海拉尔窗口在东山党政大楼](https://laobaixingbanshi.com/wenku/inner-mongolia-unemployment-benefit-2375-2026.html)
@@ -3613,3 +3616,8 @@
 - [79元买只Zippo保温杯，已拼9287件：零下二十度带出门，我盯的是这三处](https://laobaixingbanshi.com/wanle/zippo-thermos-79-yuan-pdd-2026.html)
 - [门店25元，券后14.9：瑞幸这杯99%黑巧美式，1103个城市都能下单抵扣](https://laobaixingbanshi.com/wanle/luckin-dark-chocolate-americano-149-meituan-2026.html)
 - [内蒙古失业金12月起涨到2375元：缴1年只领2个月，海拉尔窗口在东山党政大楼](https://laobaixingbanshi.com/wenku/inner-mongolia-unemployment-benefit-2375-2026.html)
+
+## 2026-12-27（3篇：法律1 / 考证1 / 招考1）
+- [二手车交了定金又反悔，钱能要回来吗？这份协议里6条先写死，过户少跑三趟](https://laobaixingbanshi.com/falv/used-car-deposit-six-clauses-hailar-2026.html)
+- [2027初级会计1月5日开报：160元、6个批次，最该先办的是1月26日前那道信息采集](https://laobaixingbanshi.com/kaozheng/2027-primary-accounting-registration-inner-mongolia.html)
+- [今天17点关网：包头医学院一附院69个控制数岗，护理36人里30个只给应届和择业期](https://laobaixingbanshi.com/zhaokao/baotou-medical-college-hospital-69-posts-2027.html)
