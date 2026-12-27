@@ -1,12 +1,15 @@
-> 更新时间：2026-12-27（新增 3 条）
+> 更新时间：2026-12-28（新增 3 条）
 
 # 老百姓办事指南 - 网站链接地图
-> 自动同步时间：2026-12-27 00:24:45
+> 自动同步时间：2026-12-28 00:28:19
 > 网站地址：[https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-> 共 3533 个链接
+> 共 3539 个链接
 ## 网站首页
 - [https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-## 所有文章（2525篇）
+## 所有文章（2528篇）
+- [乌兰布统2天1夜769元：1晚标间+2张驯鹿票+双人铜锅涮+双早，雪季住草原这笔账算给你看](https://laobaixingbanshi.com/wanle/wulanbutong-longmai-hotel-2days-769-2026.html)
+- [住院花1万，三级医院报回5850：2027年呼伦贝尔居民医保三道门槛，先扣1000再报65%](https://laobaixingbanshi.com/shebao/hulunbeier-jumin-yibao-zhuyuan-baoxiao-2027.html)
+- [内蒙古公安2027特殊职位招33人：呼伦贝尔境内7个名额，牙克石网安2个、无人机2个，鄂伦春专科可报](https://laobaixingbanshi.com/zhaokao/inner-mongolia-police-2027-special-33-posts.html)
 - [二手车交了定金又反悔，钱能要回来吗？这份协议里6条先写死，过户少跑三趟](https://laobaixingbanshi.com/falv/used-car-deposit-six-clauses-hailar-2026.html)
 - [2027初级会计1月5日开报：160元、6个批次，最该先办的是1月26日前那道信息采集](https://laobaixingbanshi.com/kaozheng/2027-primary-accounting-registration-inner-mongolia.html)
 - [今天17点关网：包头医学院一附院69个控制数岗，护理36人里30个只给应届和择业期](https://laobaixingbanshi.com/zhaokao/baotou-medical-college-hospital-69-posts-2027.html)
@@ -3621,3 +3624,8 @@
 - [二手车交了定金又反悔，钱能要回来吗？这份协议里6条先写死，过户少跑三趟](https://laobaixingbanshi.com/falv/used-car-deposit-six-clauses-hailar-2026.html)
 - [2027初级会计1月5日开报：160元、6个批次，最该先办的是1月26日前那道信息采集](https://laobaixingbanshi.com/kaozheng/2027-primary-accounting-registration-inner-mongolia.html)
 - [今天17点关网：包头医学院一附院69个控制数岗，护理36人里30个只给应届和择业期](https://laobaixingbanshi.com/zhaokao/baotou-medical-college-hospital-69-posts-2027.html)
+
+## 2026-12-28（3篇：旅游1 / 社保1 / 招考1）
+- [乌兰布统2天1夜769元：1晚标间+2张驯鹿票+双人铜锅涮+双早，雪季住草原这笔账算给你看](https://laobaixingbanshi.com/wanle/wulanbutong-longmai-hotel-2days-769-2026.html)
+- [住院花1万，三级医院报回5850：2027年呼伦贝尔居民医保三道门槛，先扣1000再报65%](https://laobaixingbanshi.com/shebao/hulunbeier-jumin-yibao-zhuyuan-baoxiao-2027.html)
+- [内蒙古公安2027特殊职位招33人：呼伦贝尔境内7个名额，牙克石网安2个、无人机2个，鄂伦春专科可报](https://laobaixingbanshi.com/zhaokao/inner-mongolia-police-2027-special-33-posts.html)
