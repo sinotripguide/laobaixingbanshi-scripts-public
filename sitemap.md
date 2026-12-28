@@ -1,12 +1,14 @@
-> 更新时间：2026-12-28（新增 3 条）
+> 更新时间：2026-12-29（新增 2 条）
 
 # 老百姓办事指南 - 网站链接地图
-> 自动同步时间：2026-12-28 00:28:19
+> 自动同步时间：2026-12-29 00:30:02
 > 网站地址：[https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-> 共 3539 个链接
+> 共 3543 个链接
 ## 网站首页
 - [https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-## 所有文章（2528篇）
+## 所有文章（2530篇）
+- [1月4日出题、1月6日试讲：内蒙古商贸职业学院教师岗15分钟纯板书，两天怎么排](https://laobaixingbanshi.com/zhaokao/imvc-2027-interview-0106-pure-chalkboard.html)
+- [查干湖冬捕一日游1388元两人：长春上门接送、含鱼宴、每人一副冰爪，出鱼多少得看天](https://laobaixingbanshi.com/wanle/chaganhu-winter-fishing-day-tour-1388-2026.html)
 - [乌兰布统2天1夜769元：1晚标间+2张驯鹿票+双人铜锅涮+双早，雪季住草原这笔账算给你看](https://laobaixingbanshi.com/wanle/wulanbutong-longmai-hotel-2days-769-2026.html)
 - [住院花1万，三级医院报回5850：2027年呼伦贝尔居民医保三道门槛，先扣1000再报65%](https://laobaixingbanshi.com/shebao/hulunbeier-jumin-yibao-zhuyuan-baoxiao-2027.html)
 - [内蒙古公安2027特殊职位招33人：呼伦贝尔境内7个名额，牙克石网安2个、无人机2个，鄂伦春专科可报](https://laobaixingbanshi.com/zhaokao/inner-mongolia-police-2027-special-33-posts.html)
@@ -3629,3 +3631,7 @@
 - [乌兰布统2天1夜769元：1晚标间+2张驯鹿票+双人铜锅涮+双早，雪季住草原这笔账算给你看](https://laobaixingbanshi.com/wanle/wulanbutong-longmai-hotel-2days-769-2026.html)
 - [住院花1万，三级医院报回5850：2027年呼伦贝尔居民医保三道门槛，先扣1000再报65%](https://laobaixingbanshi.com/shebao/hulunbeier-jumin-yibao-zhuyuan-baoxiao-2027.html)
 - [内蒙古公安2027特殊职位招33人：呼伦贝尔境内7个名额，牙克石网安2个、无人机2个，鄂伦春专科可报](https://laobaixingbanshi.com/zhaokao/inner-mongolia-police-2027-special-33-posts.html)
+
+## 2026-12-29（2篇：招考1 / 旅游1；好物当日无可发商品源，顺延）
+- [1月4日出题、1月6日试讲：内蒙古商贸职业学院教师岗15分钟纯板书，两天怎么排](https://laobaixingbanshi.com/zhaokao/imvc-2027-interview-0106-pure-chalkboard.html)
+- [查干湖冬捕一日游1388元两人：长春上门接送、含鱼宴、每人一副冰爪，出鱼多少得看天](https://laobaixingbanshi.com/wanle/chaganhu-winter-fishing-day-tour-1388-2026.html)
