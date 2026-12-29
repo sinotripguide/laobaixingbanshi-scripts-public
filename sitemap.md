@@ -1,12 +1,12 @@
-> 更新时间：2026-12-29（新增 2 条）
+> 更新时间：2026-12-30（新增 3 条）
 
 # 老百姓办事指南 - 网站链接地图
-> 自动同步时间：2026-12-29 00:30:02
+> 自动同步时间：2026-12-30 00:24:02
 > 网站地址：[https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-> 共 3543 个链接
+> 共 3546 个链接
 ## 网站首页
 - [https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-## 所有文章（2530篇）
+## 所有文章（2533篇）
 - [1月4日出题、1月6日试讲：内蒙古商贸职业学院教师岗15分钟纯板书，两天怎么排](https://laobaixingbanshi.com/zhaokao/imvc-2027-interview-0106-pure-chalkboard.html)
 - [查干湖冬捕一日游1388元两人：长春上门接送、含鱼宴、每人一副冰爪，出鱼多少得看天](https://laobaixingbanshi.com/wanle/chaganhu-winter-fishing-day-tour-1388-2026.html)
 - [乌兰布统2天1夜769元：1晚标间+2张驯鹿票+双人铜锅涮+双早，雪季住草原这笔账算给你看](https://laobaixingbanshi.com/wanle/wulanbutong-longmai-hotel-2days-769-2026.html)
@@ -2537,6 +2537,9 @@
 - [教师资格证考试科目与备考指南（笔试+面试）](https://laobaixingbanshi.com/wenku/examdata/%e6%95%99%e5%b8%88%e8%b5%84%e6%a0%bc%e8%af%81%e8%80%83%e8%af%95%e7%a7%91%e7%9b%ae%e4%b8%8e%e5%a4%87%e8%80%83%e6%8c%87%e5%8d%97%ef%bc%88%e7%ac%94%e8%af%95%e9%9d%a2%e8%af%95%ef%bc%89.html)
 - [项目总结怎么写？项目复盘报告模板](https://laobaixingbanshi.com/wenku/gelei-zongjie/%e9%a1%b9%e7%9b%ae%e6%80%bb%e7%bb%93%e6%80%8e%e4%b9%88%e5%86%99%ef%bc%9f%e9%a1%b9%e7%9b%ae%e5%a4%8d%e7%9b%98%e6%8a%a5%e5%91%8a%e6%a8%a1%e6%9d%bf.html)
 - [学期总结怎么写？学生学期总结范文模板](https://laobaixingbanshi.com/wenku/gelei-zongjie/%e5%ad%a6%e6%9c%9f%e6%80%bb%e7%bb%93%e6%80%8e%e4%b9%88%e5%86%99%ef%bc%9f%e5%ad%a6%e7%94%9f%e5%ad%a6%e6%9c%9f%e6%80%bb%e7%bb%93%e8%8c%83%e6%96%87%e6%a8%a1%e6%9d%bf.html)
+- [蜜雪冰城 9.9 元云顶芝士抹茶外卖券：省 1.9 元划不划算，我把配送费算进去了](https://laobaixingbanshi.com/wanle/mixue-yunding-matcha-coupon-999-2026.html)
+- [驾照到期换证，别卡在体检那一步：呼伦贝尔三关怎么过，逾期多久要重考](https://laobaixingbanshi.com/wenku/driving-license-renewal-hulunbuir-3-steps-2026.html)
+- [洗车卡、健身卡刚充完钱店就关门了，剩下的钱到底能不能要回来？](https://laobaixingbanshi.com/falv/prepaid-card-shop-closed-refund-2026.html)
 ## 所有页面（15个）
 - [🍜本地生活](https://laobaixingbanshi.com/local-life)
 - [🛒购物优惠](https://laobaixingbanshi.com/shopping-deals)
@@ -3635,3 +3638,8 @@
 ## 2026-12-29（2篇：招考1 / 旅游1；好物当日无可发商品源，顺延）
 - [1月4日出题、1月6日试讲：内蒙古商贸职业学院教师岗15分钟纯板书，两天怎么排](https://laobaixingbanshi.com/zhaokao/imvc-2027-interview-0106-pure-chalkboard.html)
 - [查干湖冬捕一日游1388元两人：长春上门接送、含鱼宴、每人一副冰爪，出鱼多少得看天](https://laobaixingbanshi.com/wanle/chaganhu-winter-fishing-day-tour-1388-2026.html)
+
+## 2026-12-30（3篇：本地生活·美团1 / 知识文库1 / 法律合同1）
+- [蜜雪冰城 9.9 元云顶芝士抹茶外卖券：省 1.9 元划不划算，我把配送费算进去了](https://laobaixingbanshi.com/wanle/mixue-yunding-matcha-coupon-999-2026.html)
+- [驾照到期换证，别卡在体检那一步：呼伦贝尔三关怎么过，逾期多久要重考](https://laobaixingbanshi.com/wenku/driving-license-renewal-hulunbuir-3-steps-2026.html)
+- [洗车卡、健身卡刚充完钱店就关门了，剩下的钱到底能不能要回来？](https://laobaixingbanshi.com/falv/prepaid-card-shop-closed-refund-2026.html)
