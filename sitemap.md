@@ -1,12 +1,15 @@
-> 更新时间：2026-12-30（新增 3 条）
+> 更新时间：2026-12-31（新增 3 条）
 
 # 老百姓办事指南 - 网站链接地图
-> 自动同步时间：2026-12-30 00:24:02
+> 自动同步时间：2026-12-31 00:28:12
 > 网站地址：[https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-> 共 3546 个链接
+> 共 3549 个链接
 ## 网站首页
 - [https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-## 所有文章（2533篇）
+## 所有文章（2536篇）
+- [2027上半年教资笔试1月8日10点开报：每科70元，呼伦贝尔考区设在鄂温克旗新区](https://laobaixingbanshi.com/kaozheng/2027-teacher-cert-exam-hulunbuir-0108.html)
+- [2026年度年报1月1日开报：个体户手机四步报完，这四栏填错照样进异常名录](https://laobaixingbanshi.com/chuangye/2026-annual-report-guide-individual-business.html)
+- [一张收款码两个人用，我见过最贵的一次交接班差账](https://laobaixingbanshi.com/shoukuan/payment-code-shift-handover-reconciliation.html)
 - [1月4日出题、1月6日试讲：内蒙古商贸职业学院教师岗15分钟纯板书，两天怎么排](https://laobaixingbanshi.com/zhaokao/imvc-2027-interview-0106-pure-chalkboard.html)
 - [查干湖冬捕一日游1388元两人：长春上门接送、含鱼宴、每人一副冰爪，出鱼多少得看天](https://laobaixingbanshi.com/wanle/chaganhu-winter-fishing-day-tour-1388-2026.html)
 - [乌兰布统2天1夜769元：1晚标间+2张驯鹿票+双人铜锅涮+双早，雪季住草原这笔账算给你看](https://laobaixingbanshi.com/wanle/wulanbutong-longmai-hotel-2days-769-2026.html)
@@ -3643,3 +3646,8 @@
 - [蜜雪冰城 9.9 元云顶芝士抹茶外卖券：省 1.9 元划不划算，我把配送费算进去了](https://laobaixingbanshi.com/wanle/mixue-yunding-matcha-coupon-999-2026.html)
 - [驾照到期换证，别卡在体检那一步：呼伦贝尔三关怎么过，逾期多久要重考](https://laobaixingbanshi.com/wenku/driving-license-renewal-hulunbuir-3-steps-2026.html)
 - [洗车卡、健身卡刚充完钱店就关门了，剩下的钱到底能不能要回来？](https://laobaixingbanshi.com/falv/prepaid-card-shop-closed-refund-2026.html)
+
+## 2026-12-31（3篇：职业考证1 / 创业办事1 / 商户收款1）
+- [2027上半年教资笔试1月8日10点开报：每科70元，呼伦贝尔考区设在鄂温克旗新区](https://laobaixingbanshi.com/kaozheng/2027-teacher-cert-exam-hulunbuir-0108.html)
+- [2026年度年报1月1日开报：个体户手机四步报完，这四栏填错照样进异常名录](https://laobaixingbanshi.com/chuangye/2026-annual-report-guide-individual-business.html)
+- [一张收款码两个人用，我见过最贵的一次交接班差账](https://laobaixingbanshi.com/shoukuan/payment-code-shift-handover-reconciliation.html)
