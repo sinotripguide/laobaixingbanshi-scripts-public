@@ -1,12 +1,15 @@
-> 更新时间：2026-12-31（新增 3 条）
+> 更新时间：2027-01-01（新增 3 条）
 
 # 老百姓办事指南 - 网站链接地图
-> 自动同步时间：2026-12-31 00:28:12
+> 自动同步时间：2027-01-01 00:40:00
 > 网站地址：[https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-> 共 3549 个链接
+> 共 3552 个链接
 ## 网站首页
 - [https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-## 所有文章（2536篇）
+## 所有文章（2539篇）
+- [罗湖129个编制教师岗，1月4日18点关网：1月7日那7小时才是真正的分水岭](https://laobaixingbanshi.com/zhaokao/luohu-129-teacher-2027.html)
+- [先把三道资格关过了，再谈西沙4天3晚邮轮6908元值不值](https://laobaixingbanshi.com/wanle/xisha-cruise-4d3n-2027.html)
+- [医保目录今天换版：新增107种、调出34种，调出的药还能报到6月30日](https://laobaixingbanshi.com/shebao/yibao-mulu-2027.html)
 - [2027上半年教资笔试1月8日10点开报：每科70元，呼伦贝尔考区设在鄂温克旗新区](https://laobaixingbanshi.com/kaozheng/2027-teacher-cert-exam-hulunbuir-0108.html)
 - [2026年度年报1月1日开报：个体户手机四步报完，这四栏填错照样进异常名录](https://laobaixingbanshi.com/chuangye/2026-annual-report-guide-individual-business.html)
 - [一张收款码两个人用，我见过最贵的一次交接班差账](https://laobaixingbanshi.com/shoukuan/payment-code-shift-handover-reconciliation.html)
@@ -3651,3 +3654,8 @@
 - [2027上半年教资笔试1月8日10点开报：每科70元，呼伦贝尔考区设在鄂温克旗新区](https://laobaixingbanshi.com/kaozheng/2027-teacher-cert-exam-hulunbuir-0108.html)
 - [2026年度年报1月1日开报：个体户手机四步报完，这四栏填错照样进异常名录](https://laobaixingbanshi.com/chuangye/2026-annual-report-guide-individual-business.html)
 - [一张收款码两个人用，我见过最贵的一次交接班差账](https://laobaixingbanshi.com/shoukuan/payment-code-shift-handover-reconciliation.html)
+
+## 2027-01-01（3篇：招考就业1 / 旅游酒店1 / 社保医保1）
+- [罗湖129个编制教师岗，1月4日18点关网：1月7日那7小时才是真正的分水岭](https://laobaixingbanshi.com/zhaokao/luohu-129-teacher-2027.html)
+- [先把三道资格关过了，再谈西沙4天3晚邮轮6908元值不值](https://laobaixingbanshi.com/wanle/xisha-cruise-4d3n-2027.html)
+- [医保目录今天换版：新增107种、调出34种，调出的药还能报到6月30日](https://laobaixingbanshi.com/shebao/yibao-mulu-2027.html)
