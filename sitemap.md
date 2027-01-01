@@ -1,12 +1,15 @@
-> 更新时间：2027-01-01（新增 3 条）
+> 更新时间：2027-01-02（新增 3 条）
 
 # 老百姓办事指南 - 网站链接地图
-> 自动同步时间：2027-01-01 00:40:00
+> 自动同步时间：2027-01-02 00:40:00
 > 网站地址：[https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-> 共 3552 个链接
+> 共 3555 个链接
 ## 网站首页
 - [https://laobaixingbanshi.com](https://laobaixingbanshi.com)
-## 所有文章（2539篇）
+## 所有文章（2542篇）
+- [只标了175码的240g：348元这件过膝羽绒服，买小码前得先问一句](https://laobaixingbanshi.com/wanle/xuezhongfei-240g-over-knee-puffer-348-pdd.html)
+- [699元住八达岭皇冠假日含双人汤泉：这张券只到2月13日，春节用不上](https://laobaixingbanshi.com/wanle/crowne-plaza-badaling-699-meituan.html)
+- [2009年出生的男孩今年要登记：海拉尔两个街道武装部的窗口说法与材料清单](https://laobaixingbanshi.com/wenku/bingyi-dengji-2027-hailar-guide.html)
 - [罗湖129个编制教师岗，1月4日18点关网：1月7日那7小时才是真正的分水岭](https://laobaixingbanshi.com/zhaokao/luohu-129-teacher-2027.html)
 - [先把三道资格关过了，再谈西沙4天3晚邮轮6908元值不值](https://laobaixingbanshi.com/wanle/xisha-cruise-4d3n-2027.html)
 - [医保目录今天换版：新增107种、调出34种，调出的药还能报到6月30日](https://laobaixingbanshi.com/shebao/yibao-mulu-2027.html)
@@ -3659,3 +3662,9 @@
 - [罗湖129个编制教师岗，1月4日18点关网：1月7日那7小时才是真正的分水岭](https://laobaixingbanshi.com/zhaokao/luohu-129-teacher-2027.html)
 - [先把三道资格关过了，再谈西沙4天3晚邮轮6908元值不值](https://laobaixingbanshi.com/wanle/xisha-cruise-4d3n-2027.html)
 - [医保目录今天换版：新增107种、调出34种，调出的药还能报到6月30日](https://laobaixingbanshi.com/shebao/yibao-mulu-2027.html)
+
+## 2027-01-02（3篇：购物优惠1 / 本地生活·美团1 / 知识文库1）
+- [只标了175码的240g：348元这件过膝羽绒服，买小码前得先问一句](https://laobaixingbanshi.com/wanle/xuezhongfei-240g-over-knee-puffer-348-pdd.html)
+- [699元住八达岭皇冠假日含双人汤泉：这张券只到2月13日，春节用不上](https://laobaixingbanshi.com/wanle/crowne-plaza-badaling-699-meituan.html)
+- [2009年出生的男孩今年要登记：海拉尔两个街道武装部的窗口说法与材料清单](https://laobaixingbanshi.com/wenku/bingyi-dengji-2027-hailar-guide.html)
+
